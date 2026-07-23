@@ -1,5 +1,5 @@
 # ACME Baristas — Global Coffee Market Analysis
-**Nium Data Analytics Case Study**
+** Data Analytics Case Study**
 
 ---
 
@@ -15,7 +15,7 @@ factors for a new coffee chain entry.
 
 ## Project Structure
 
-nium-coffee-analysis/
+Market-coffee-analysis/
 
 ├── pipeline.py              # Full data pipeline: ingest, clean, join, load
 
@@ -43,8 +43,8 @@ nium-coffee-analysis/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Debjyoti0599/nium-coffee-analysis.git
-cd nium-coffee-analysis
+git clone https://github.com/Debjyoti0599/Market-coffee-analysis.git
+cd Market-coffee-analysis
 ```
 
 ### 2. Install dependencies
